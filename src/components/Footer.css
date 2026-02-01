@@ -1,0 +1,23 @@
+.footer {
+  border-top: 1px solid var(--clr-border);
+  padding: 2rem 1.5rem;
+  background: var(--clr-bg);
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-text {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  color: var(--clr-text-muted);
+  font-weight: 300;
+}
+
+.footer-text span {
+  color: var(--clr-text);
+  font-weight: 500;
+}
