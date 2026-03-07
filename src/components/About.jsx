@@ -21,7 +21,7 @@ export default function About() {
         <h2 className="section-title">A little about me</h2>
         <div className="about-grid">
           <div className="about-text">
-            <p>
+              <p>
               I'm a 3rd year Computer Science student with a passion for building things that live on the internet.
               Whether it's architecting a clean frontend, designing intuitive user flows, or editing video content —
               I enjoy the full creative process from concept to polish.
